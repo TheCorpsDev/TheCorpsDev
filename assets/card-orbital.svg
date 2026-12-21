@@ -3,6 +3,6 @@
 <rect x="2" y="2" width="286" height="278" fill="#fffaf0" stroke="#111111" stroke-width="3"/>
 <text x="26" y="44" font-family="SMonoE,'Space Mono',ui-monospace,Menlo,Consolas,monospace" font-weight="700" font-size="11.5" letter-spacing="1.6" fill="#ff5b2e">// DEV TOOLS · 2026</text>
 <text x="25" y="96" font-family="AntonE,Anton,Impact,'Arial Narrow',sans-serif" font-size="42" fill="#111111">ORBITAL</text>
-<g font-family="SMonoE,'Space Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#333333"><text x="26" y="126">A personal GitHub dashboard:</text><text x="26" y="148">projects, pull requests,</text><text x="26" y="170">workflow runs and Kanban</text><text x="26" y="192">boards in one place.</text></g>
+<g font-family="SMonoE,'Space Mono',ui-monospace,Menlo,Consolas,monospace" font-size="13" fill="#333333"><text x="26" y="126">A personal GitHub dashboard:</text><text x="26" y="148">pull requests, Dependabot,</text><text x="26" y="170">Actions, issues and a task</text><text x="26" y="192">board per project.</text></g>
 <rect x="26" y="226" width="234" height="2.5" fill="#111111"/>
-<text x="26" y="252" font-family="SMonoE,'Space Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#555555">TypeScript · GitHub API</text></svg>
+<text x="26" y="252" font-family="SMonoE,'Space Mono',ui-monospace,Menlo,Consolas,monospace" font-size="11.5" fill="#555555">Laravel 13 · React 19 · MySQL</text></svg>
