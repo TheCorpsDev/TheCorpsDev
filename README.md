@@ -1,42 +1,13 @@
-<div align="center">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/etna-light.svg"><img src="assets/etna-dark.svg" width="100%" alt="Mount Etna seen from the sea, drawn from elevation data"></picture>
 
-<img src="assets/hero.svg" width="100%" alt="Gabriele Privitera, backend developer" />
+I'm a backend developer at Zucchetti, in Sicily, since April 2024. I work in PHP and Laravel on **Beddy**, a SaaS platform for managing hotels and other accommodation: integrations with booking channels such as Airbnb and Trip.com, online payments, partner APIs, and the production issues customers report.
 
-<a href="https://github.com/TheCorpsDev"><img src="assets/pill-github.svg" width="31%" alt="GitHub" /></a>
-<a href="https://portfolio.thecorps-cloud.it"><img src="assets/pill-portfolio.svg" width="31%" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/gabriele-privitera-5a374226a"><img src="assets/pill-linkedin.svg" width="31%" alt="LinkedIn" /></a>
+In my spare time I design, build and run my own projects, from the data model to the server. The ones I maintain are pinned below. If you write Laravel, start with [laravel-cqrs](https://github.com/TheCorpsDev/laravel-cqrs), a command and query bus you can install from [Packagist](https://packagist.org/packages/thecorps/laravel-cqrs).
 
-<br/>
+**At work:** PHP, Laravel, MySQL, Redis, Elasticsearch, Docker, Kubernetes, AWS<br>
+**On my own:** TypeScript, React, PostgreSQL, Go, Rust, GitHub Actions<br>
+**Studying:** Computer Science for Digital Businesses, Digital Transformation & Cybersecurity track, at Pegaso Online University
 
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/h-building-light.svg">
-  <img src="assets/h-building.svg" width="100%" alt="Building">
-</picture>
+Experience, certifications and CV are on [my portfolio](https://portfolio.thecorps-cloud.it). You can also find me on [LinkedIn](https://www.linkedin.com/in/gabriele-privitera-5a374226a).
 
-<img src="assets/card-worthsplit.svg" width="32%" alt="Worth Split" />
-<img src="assets/card-orbital.svg" width="32%" alt="Orbital" />
-<img src="assets/card-zucchetti.svg" width="32%" alt="Zucchetti" />
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/h-numbers-light.svg">
-  <img src="assets/h-numbers.svg" width="100%" alt="By the numbers">
-</picture>
-
-<img src="assets/numbers.svg" width="100%" alt="378 contributions, 154 commits, 68 pull requests, 11 day streak" />
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/h-stack-light.svg">
-  <img src="assets/h-stack.svg" width="100%" alt="Stack">
-</picture>
-
-<img src="assets/stack.svg" width="100%" alt="Tech stack" />
-
-<br/>
-
-<img src="assets/footer.svg" width="100%" alt="May the source be with you" />
-
-</div>
+<sub>The drawing is Mount Etna seen from the sea. I live at its foot, in Acireale. Elevation data from [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/).</sub>
